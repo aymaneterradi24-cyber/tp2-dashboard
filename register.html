@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Inscription à l'outil de suivi des étudiants">
+  <title>Inscription | StudentBoard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/validation.js" defer></script>
+</head>
+<body class="page-auth">
+  <main class="auth">
+    <a class="brand" href="login.html">Student<span>Board</span></a>
+    <section class="auth__card">
+      <p class="eyebrow">Rejoignez-nous</p>
+      <h1>Créer un compte</h1>
+      <p class="auth__intro">Renseignez les informations ci-dessous pour continuer.</p>
+      <form id="inscription" novalidate>
+        <div class="form-group">
+          <label for="nom">Nom complet</label>
+          <input id="nom" name="nom" type="text" autocomplete="name" required>
+          <small class="erreur" id="err-nom" aria-live="polite"></small>
+        </div>
+        <div class="form-group">
+          <label for="email">Adresse e-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <small class="erreur" id="err-email" aria-live="polite"></small>
+        </div>
+        <div class="form-group">
+          <label for="password">Mot de passe</label>
+          <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+          <small class="erreur" id="err-password" aria-live="polite"></small>
+        </div>
+        <div class="form-group">
+          <label for="confirmation">Confirmer le mot de passe</label>
+          <input id="confirmation" name="confirmation" type="password" autocomplete="new-password" required>
+          <small class="erreur" id="err-confirmation" aria-live="polite"></small>
+        </div>
+        <button class="button button--primary button--full" type="submit">Créer mon compte</button>
+      </form>
+      <p class="auth__footer">Vous avez déjà un compte ? <a href="login.html">Se connecter</a></p>
+    </section>
+    <p class="auth__note">Projet pédagogique · Web Fullstack 2026</p>
+  </main>
+</body>
+</html>

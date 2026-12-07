@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Connexion à l'outil de suivi des étudiants">
+  <title>Connexion | StudentBoard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/validation.js" defer></script>
+</head>
+<body class="page-auth">
+  <main class="auth">
+    <a class="brand" href="login.html">Student<span>Board</span></a>
+    <section class="auth__card">
+      <p class="eyebrow">Espace étudiant</p>
+      <h1>Content de vous revoir</h1>
+      <p class="auth__intro">Connectez-vous pour accéder à votre tableau de bord.</p>
+      <form id="connexion" novalidate>
+        <div class="form-group">
+          <label for="email">Adresse e-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <small class="erreur" id="err-email" aria-live="polite"></small>
+        </div>
+        <div class="form-group">
+          <label for="password">Mot de passe</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required>
+          <small class="erreur" id="err-password" aria-live="polite"></small>
+        </div>
+        <button class="button button--primary button--full" type="submit">Se connecter</button>
+      </form>
+      <p class="auth__footer">Pas encore de compte ? <a href="register.html">Créer un compte</a></p>
+    </section>
+    <p class="auth__note">Projet pédagogique · Web Fullstack 2026</p>
+  </main>
+</body>
+</html>
